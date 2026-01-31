@@ -1,0 +1,6 @@
+ultralytics
+cv2
+pandas
+pytorch
+opencv-python
+opencv-python-headless
